@@ -1,0 +1,52 @@
+[
+ {
+  "id": "1",
+  "name": "Hero waist chain video",
+  "effective_status": "ACTIVE",
+  "creative": {
+   "object_type": "VIDEO",
+   "video_id": "v1"
+  },
+  "link": "https://example-store.com/products/item-1"
+ },
+ {
+  "id": "2",
+  "name": "Catalogue all products",
+  "effective_status": "PAUSED",
+  "creative": {
+   "object_type": "SHARE",
+   "video_id": null
+  },
+  "link": "https://example-store.com/products/item-2"
+ },
+ {
+  "id": "3",
+  "name": "Gift set static",
+  "effective_status": "ACTIVE",
+  "creative": {
+   "object_type": "SHARE",
+   "video_id": null
+  },
+  "link": "https://example-store.com/products/item-3"
+ },
+ {
+  "id": "4",
+  "name": "Earrings carousel",
+  "effective_status": "ACTIVE",
+  "creative": {
+   "object_type": "SHARE",
+   "video_id": null
+  },
+  "link": "https://example-store.com/products/item-4"
+ },
+ {
+  "id": "5",
+  "name": "New founder video",
+  "effective_status": "ACTIVE",
+  "creative": {
+   "object_type": "VIDEO",
+   "video_id": "v5"
+  },
+  "link": "https://example-store.com/products/item-5"
+ }
+]

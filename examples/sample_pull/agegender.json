@@ -1,0 +1,95 @@
+[
+ {
+  "spend": "120000",
+  "impressions": "640000",
+  "inline_link_clicks": "8000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "6000"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "600"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "240"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "130"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "300000"
+   }
+  ],
+  "age": "25-34",
+  "gender": "female"
+ },
+ {
+  "spend": "60000",
+  "impressions": "320000",
+  "inline_link_clicks": "4000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "2500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "200"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "80"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "age": "35-44",
+  "gender": "female"
+ },
+ {
+  "spend": "30000",
+  "impressions": "176000",
+  "inline_link_clicks": "2200",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1000"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "110"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "28"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "10"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "31000"
+   }
+  ],
+  "age": "25-34",
+  "gender": "male"
+ }
+]

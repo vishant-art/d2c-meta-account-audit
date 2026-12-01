@@ -1,0 +1,92 @@
+[
+ {
+  "spend": "90000",
+  "impressions": "480000",
+  "inline_link_clicks": "6000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "4500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "450"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "180"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "90"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "200000"
+   }
+  ],
+  "region": "Maharashtra"
+ },
+ {
+  "spend": "70000",
+  "impressions": "400000",
+  "inline_link_clicks": "5000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "3500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "300"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "120"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "60"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "150000"
+   }
+  ],
+  "region": "Delhi"
+ },
+ {
+  "spend": "50000",
+  "impressions": "256000",
+  "inline_link_clicks": "3200",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "160"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "48"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "20"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "51000"
+   }
+  ],
+  "region": "Uttar Pradesh"
+ }
+]

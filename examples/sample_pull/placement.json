@@ -1,0 +1,95 @@
+[
+ {
+  "spend": "150000",
+  "impressions": "720000",
+  "inline_link_clicks": "9000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "7600"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "700"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "280"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "150"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "350000"
+   }
+  ],
+  "publisher_platform": "instagram",
+  "platform_position": "feed"
+ },
+ {
+  "spend": "50000",
+  "impressions": "320000",
+  "inline_link_clicks": "4000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "180"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "18"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "40000"
+   }
+  ],
+  "publisher_platform": "facebook",
+  "platform_position": "facebook_reels"
+ },
+ {
+  "spend": "10000",
+  "impressions": "96000",
+  "inline_link_clicks": "1200",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "400"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "30"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "8"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "2"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "11000"
+   }
+  ],
+  "publisher_platform": "audience_network",
+  "platform_position": "classic"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "spend": "30000",
+  "impressions": "160000",
+  "inline_link_clicks": "2000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "150"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "hourly_stats_aggregated_by_advertiser_time_zone": "01:00:00 - 01:59:59"
+ },
+ {
+  "spend": "30000",
+  "impressions": "160000",
+  "inline_link_clicks": "2000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "150"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "hourly_stats_aggregated_by_advertiser_time_zone": "09:00:00 - 09:59:59"
+ },
+ {
+  "spend": "30000",
+  "impressions": "160000",
+  "inline_link_clicks": "2000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "150"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "hourly_stats_aggregated_by_advertiser_time_zone": "13:00:00 - 13:59:59"
+ },
+ {
+  "spend": "30000",
+  "impressions": "160000",
+  "inline_link_clicks": "2000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "150"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "hourly_stats_aggregated_by_advertiser_time_zone": "20:00:00 - 20:59:59"
+ },
+ {
+  "spend": "30000",
+  "impressions": "160000",
+  "inline_link_clicks": "2000",
+  "actions": [
+   {
+    "action_type": "landing_page_view",
+    "value": "1500"
+   },
+   {
+    "action_type": "omni_add_to_cart",
+    "value": "150"
+   },
+   {
+    "action_type": "omni_initiated_checkout",
+    "value": "60"
+   },
+   {
+    "action_type": "omni_purchase",
+    "value": "30"
+   }
+  ],
+  "action_values": [
+   {
+    "action_type": "omni_purchase",
+    "value": "70000"
+   }
+  ],
+  "hourly_stats_aggregated_by_advertiser_time_zone": "22:00:00 - 22:59:59"
+ }
+]
