@@ -221,10 +221,12 @@ def cmd_report(a):
 
     # 1. status
     st = collections.Counter(x.get("effective_status", "?") for x in ads)
-    spend_off = sum(m(r)["spend"] for r in ad_rows if info.get(r["ad_id"], {}).get("effective_status") != "ACTIVE")
+    spend_off = sum(m(r)["spend"] for r in ad_rows if r["ad_id"] in info and info[r["ad_id"]].get("effective_status") != "ACTIVE")
+    spend_unknown = sum(m(r)["spend"] for r in ad_rows if r["ad_id"] not in info)
     out += ["## 1. Status today (check before any pause advice)", "",
-            ", ".join(f"{k}: {v}" for k, v in st.most_common()) or "no ad list",
-            f"\nSpend in the period on ads that are not ACTIVE now: {money(spend_off)} of {money(total['spend'])} ({pct(spend_off, total['spend'])}).",
+            ", ".join(f"{k}: {v}" for k, v in st.most_common()) or "no ad list (ads.json missing): status unknown",
+            f"\nSpend in the period on ads that are not ACTIVE now: {money(spend_off)} of {money(total['spend'])} ({pct(spend_off, total['spend'])})."
+            + (f" Status unknown for {money(spend_unknown)} of spend (ads not in ads.json)." if spend_unknown else ""),
             "If most spend sits on ads that are already off, say so first and write RESTART or AVOID verdicts, not pause advice.", ""]
 
     # 2. monthly
@@ -267,7 +269,8 @@ def cmd_report(a):
         rows.append([r.get("ad_name", "")[:40], x.get("effective_status", "?"), kind, money(v["spend"]),
                      pct(v["spend"], t["spend"]), int(v["buys"]), pct(v["buys"], t["buys"]), ratio(v["value"], v["spend"]),
                      (f"{100 * v['clicks'] / v['impr']:.1f}%" if v["impr"] else "-"), "; ".join(flags)])
-    out += [f"## 4. Ads by spend (top {a.top}; cut line for zero-purchase ads: {money(zero_cut)})", "",
+    cut_note = "" if a.min_spend or cpp else ", a placeholder because the period has no purchases: set --min-spend"
+    out += [f"## 4. Ads by spend (top {a.top}; cut line for zero-purchase ads: {money(zero_cut)}{cut_note})", "",
             table(["Ad", "Status now", "Format", "Spend", "Spend share", "Purchases", "Purchase share",
                    "Sales per 1 spent", "Link CTR", "Flag"], rows[: a.top]), "",
             "## 5. Format", "", share_table(fmt, "Format", 10, t), ""]

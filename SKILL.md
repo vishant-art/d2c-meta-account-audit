@@ -13,12 +13,12 @@ A read-only audit of a Meta ad account and the store it sells for. The output is
 - A brand asks "why are our ads not working" or "where is the money going".
 - Before a pitch, when you have read access for a few days.
 
-Do not use it for the daily check on an account you already run. Use `meta-ad-round` for that.
+Do not use it for the daily check on an account you already run. Use [`meta-ad-round`](https://github.com/vishant-art/meta-ad-round) for that.
 
 ## Inputs needed
 
 - Meta read access: a token with `ads_read` in `META_ACCESS_TOKEN`, and the ad account id.
-- Store access: Shopify orders, products and stock for the same period. The `shopify-sales-and-stock` skill covers how to pull them.
+- Store access: Shopify orders, products and stock for the same period. The [`shopify-sales-and-stock`](https://github.com/vishant-art/shopify-sales-and-stock) skill covers how to pull them.
 - Optional: `META_API_VERSION` set to a current Marketing API version (the script defaults to `v21.0`; Meta retires old versions on a schedule).
 - Optional: a Page token in `META_PAGE_TOKEN` to read ad comments. The ads token alone usually cannot read them.
 - The brand's own view: what they sell most, their margin or break-even cost per order, any offer running now, and who else touches the account (in-house team, another agency).
@@ -42,7 +42,7 @@ python3 scripts/audit_pull.py pull --account act_<id> --days 90 --out audit_data
 python3 scripts/audit_pull.py report --dir audit_data > audit_tables.md
 ```
 
-The pull runs six async report jobs (monthly, ad, placement, region, hour, age and gender) plus the live ad list with status, format, thumbnail and landing link. Async jobs keep you under the rate limit on the lowest API access tier; see the `meta-api-safe-ops` skill for why. The report step works offline and prints tables with flags. Try it on `examples/sample_pull` first; the result is in `examples/sample_report.md`.
+The pull runs six async report jobs (monthly, ad, placement, region, hour, age and gender) plus the live ad list with status, format, thumbnail and landing link. Async jobs keep you under the rate limit on the lowest API access tier; see the [`meta-api-safe-ops`](https://github.com/vishant-art/meta-api-safe-ops) skill for why. The report step works offline and prints tables with flags. Try it on `examples/sample_pull` first; the result is in `examples/sample_report.md`.
 
 Then pull store orders by day and by product for the same 90 days, and current stock for every product an active ad links to.
 
@@ -145,11 +145,11 @@ Report, findings section:
 - Every finding: plain title, number with date range, named object, one action.
 - A clear line on what is already off and what to restart.
 - A "could not check" list with the access each item needs.
-- If the report is read aloud on a call, run it through the `plain-english-copy-gate` skill first.
+- If the report is read aloud on a call, run it through the [`plain-english-copy-gate`](https://github.com/vishant-art/plain-english-copy-gate) skill first.
 
 ## Related skills
 
-- `meta-api-safe-ops` for token, rate-limit and async-job details.
-- `shopify-sales-and-stock` for store orders and the stock check per ad.
-- `competitor-ad-research` if the brand wants a view of what others in the category run.
+- [`meta-api-safe-ops`](https://github.com/vishant-art/meta-api-safe-ops) for token, rate-limit and async-job details.
+- [`shopify-sales-and-stock`](https://github.com/vishant-art/shopify-sales-and-stock) for store orders and the stock check per ad.
+- [`competitor-ad-research`](https://github.com/vishant-art/competitor-ad-research) if the brand wants a view of what others in the category run.
 - The public `claude-ads` `ads-audit` skill runs a setup checklist (pixel, conversions API, structure). Use it for the appendix; this skill covers the findings that sit above it.
